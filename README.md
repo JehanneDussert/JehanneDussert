@@ -18,7 +18,7 @@
 
 <div align="center">
 
-### AI Governance · Law × Code
+### Group AI Governance · Law × Code
 
 Engineer and jurist. I turn legal rules into code that checks AI systems while they run.
 
