@@ -30,8 +30,8 @@ Engineer and jurist. I turn legal rules into code that checks AI systems while t
 
 ### 💼 Current role
 
-**AI Governance Lead** @ AXA Group Operations
-Group-level AI governance for a global insurer operating across 17 countries · EU AI Act implementation · stakeholder network spanning Business, Data Science, MLOps, Legal, Risk, and Public Affairs.
+**Group AI Governance Lead** @ AXA Group Operations
+Group-level AI governance for a global insurer operating across 17 countries · agentic AI and policy-as-code controls · EU AI Act implementation · stakeholder network spanning Business, Data Science, MLOps, Legal, Risk, and Public Affairs.
 
 ---
 
@@ -52,18 +52,23 @@ Heat, air and noise, housing, access to care, and travel times to everyday place
 [![Paper](https://img.shields.io/badge/arXiv-2605.24737-b31b1b.svg)](https://arxiv.org/abs/2605.24737)
 [![Dataset](https://img.shields.io/badge/HuggingFace-Dataset-yellow)](https://huggingface.co/datasets/JehanneDussert/govllm-compliance-corpus)
 [![OECD.AI](https://img.shields.io/badge/OECD.AI-Catalogue%20of%20Tools-0b4e8c)](https://oecd.ai/en/catalogue/tools/govllm)
+[![GitHub stars](https://img.shields.io/github/stars/JehanneDussert/govllm?style=flat&logo=github&label=stars)](https://github.com/JehanneDussert/govllm/stargazers)
 
 Each use case gets a governance profile written as code, with criteria mapped to the AI Act, GDPR, ANSSI and OWASP LLM Top 10. Small local models judge every output against it, and requests are routed to the model that meets its rules. No data leaves your infrastructure.
 
 > *How do you justify a model choice six months after go-live?*
 
+Related: the policy-as-code guidance and European Agent Passport proposed by the Agentic AI Governance track at [Hacktivate AI 2.0](https://www.jehannedussert.com/talks) (Dec 2026).
+
 ---
 
 ### 🎙️ Talks & writing
 
-- **United Nations**: contribution to the [Global Dialogue on AI Governance](https://www.un.org/global-dialogue-ai-governance/en/inputs) (2026)
-- **European Commission**: contribution on AI Act Article 50 (2026)
+- **[Hacktivate AI 2.0](https://events.openai.com/hacktivateai/)** (CEPS, ECIPE, OpenAI): track captain, Agentic AI Governance, Brussels (Dec 2026). Three proposals: clear roles across model provider, agent provider, user and counterparty · policy-as-code guidance · a European Agent Passport
+- **Governing agentic AI at scale**: talk, Chief Data & AI Officers meeting hosted by Umake (Nov 2026)
 - **Parlez-moi d'IA n°106**, Radio Cause Commune ([listen](https://www.youtube.com/watch?v=VBzLZySLnWU&t=482s), 2026)
+- **European Commission**: contribution on AI Act Article 50 (2026)
+- **United Nations**: contribution to the [Global Dialogue on AI Governance](https://www.un.org/global-dialogue-ai-governance/en/inputs) (2026)
 - **[Hacktivate AI](https://events.openai.com/hacktivateai/)**: invited speaker, Brussels (2025)
 - **Council of Europe**: [first report on AI in the judiciary](https://rm.coe.int/cepej-aiab-2024-4rev5-en-first-aiab-report-2788-0938-9324-v-1/1680b49def), AI Advisory Board (2025)
 
