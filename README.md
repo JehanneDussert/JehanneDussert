@@ -5,15 +5,6 @@
   <a href="https://www.linkedin.com/in/jehanne-dussert/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/-LinkedIn-333333?style=for-the-badge&logo=LinkedIn" />
   </a>
-  <a href="https://medium.com/@jehanne-dussert" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Medium-333333?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/JehanneDussert" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Twitter-333333?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/jehanne.codes/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-333333.svg?style=for-the-badge&logo=Instagram&logoColor=white" />
-  </a>
 </h1>
 
 <div align="center">
@@ -80,10 +71,10 @@ Related: the policy-as-code guidance and European Agent Passport proposed by the
 Hands-on LLM deployment and design of a national AI governance framework for a 95,000-staff
 public administration · large-scale GenAI across 11 directorates · EU [Fiscalis](https://taxation-customs.ec.europa.eu/fiscalis-programme_en) working group
 
-**[Albert](https://github.com/etalab-ia/franceservices-frontend)** — Front-end developer @ [Etalab](https://github.com/etalab-ia/) / [DINUM](https://github.com/DISIC)
+**[Albert](https://github.com/etalab-ia/franceservices-frontend)** — Generative AI Engineer @ [DINUM](https://github.com/DISIC) ([Etalab](https://github.com/etalab-ia/))
 The French civil service's LLM assistant · [Learn more](https://www.info.gouv.fr/actualite/ia-connaissez-vous-albert)
 
-**[TwinCity](https://github.com/twin-city/unreal-project)** — Lead 3D developer @ French Ministry of the Interior
+**[TwinCity](https://github.com/twin-city/unreal-project)** — Lead 3D developer @ French Ministry of the Interior · Government Innovation Fellow ([EIG](https://eig.etalab.gouv.fr/))
 Synthetic data generator to detect bias in pedestrian detection algorithms ·
 [Docs](https://github.com/twin-city/unreal-project/wiki) · [Learn more](https://eig.etalab.gouv.fr/defis/twincity/)
 
