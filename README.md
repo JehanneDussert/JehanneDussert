@@ -69,7 +69,7 @@ Related: the policy-as-code guidance and European Agent Passport proposed by the
 - **Parlez-moi d'IA n°106**, Radio Cause Commune ([listen](https://www.youtube.com/watch?v=VBzLZySLnWU&t=482s), 2026)
 - **European Commission**: contribution on AI Act Article 50 (2026)
 - **United Nations**: contribution to the [Global Dialogue on AI Governance](https://www.un.org/global-dialogue-ai-governance/en/inputs) (2026)
-- **[Hacktivate AI](https://events.openai.com/hacktivateai/)**: invited speaker, Brussels (2025)
+- **[Hacktivate AI](https://events.openai.com/hacktivateai/)**: participant, pitched my team’s proposals, Brussels (2025)
 - **Council of Europe**: [first report on AI in the judiciary](https://rm.coe.int/cepej-aiab-2024-4rev5-en-first-aiab-report-2788-0938-9324-v-1/1680b49def), AI Advisory Board (2025)
 
 ---
