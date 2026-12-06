@@ -46,6 +46,7 @@ Heat, air and noise, housing, access to care, and travel times to everyday place
 **[GovLLM](https://github.com/JehanneDussert/govllm)**
 — Continuous LLM governance monitoring for regulated environments. Self-hosted, policy-as-code.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24903179.svg)](https://doi.org/10.5281/zenodo.24903179)
 [![Paper](https://img.shields.io/badge/arXiv-2605.24737-b31b1b.svg)](https://arxiv.org/abs/2605.24737)
 [![Dataset](https://img.shields.io/badge/HuggingFace-Dataset-yellow)](https://huggingface.co/datasets/JehanneDussert/govllm-compliance-corpus)
 [![OECD.AI](https://img.shields.io/badge/OECD.AI-Catalogue%20of%20Tools-0b4e8c)](https://oecd.ai/en/catalogue/tools/govllm)
