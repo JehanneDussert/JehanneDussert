@@ -5,6 +5,12 @@
   <a href="https://www.linkedin.com/in/jehanne-dussert/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/-LinkedIn-333333?style=for-the-badge&logo=LinkedIn" />
   </a>
+  <a href="https://scholar.google.com/citations?user=GnSxh78AAAAJ" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/-Google%20Scholar-333333?style=for-the-badge&logo=googlescholar&logoColor=white" />
+  </a>
+  <a href="https://orcid.org/0009-0008-3247-2180" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/-ORCID-333333?style=for-the-badge&logo=orcid&logoColor=white" />
+  </a>
 </h1>
 
 <div align="center">
@@ -43,6 +49,7 @@ Heat, air and noise, housing, access to care, and travel times to everyday place
 [![Paper](https://img.shields.io/badge/arXiv-2605.24737-b31b1b.svg)](https://arxiv.org/abs/2605.24737)
 [![Dataset](https://img.shields.io/badge/HuggingFace-Dataset-yellow)](https://huggingface.co/datasets/JehanneDussert/govllm-compliance-corpus)
 [![OECD.AI](https://img.shields.io/badge/OECD.AI-Catalogue%20of%20Tools-0b4e8c)](https://oecd.ai/en/catalogue/tools/govllm)
+[![Interoperable Europe](https://img.shields.io/badge/Interoperable%20Europe-EUPL%20collection-003399)](https://interoperable-europe.ec.europa.eu/node/734444)
 [![GitHub stars](https://img.shields.io/github/stars/JehanneDussert/govllm?style=flat&logo=github&label=stars)](https://github.com/JehanneDussert/govllm/stargazers)
 
 Each use case gets a governance profile written as code, with criteria mapped to the AI Act, GDPR, ANSSI and OWASP LLM Top 10. Small local models judge every output against it, and requests are routed to the model that meets its rules. No data leaves your infrastructure.
@@ -68,11 +75,10 @@ Related: the policy-as-code guidance and European Agent Passport proposed by the
 ### 🏛️ Previous work
 
 **[DGFiP](https://github.com/dgfip)** — Tech Lead GenAI & AI Governance Coordinator
-Hands-on LLM deployment and design of a national AI governance framework for a 95,000-staff
-public administration · large-scale GenAI across 11 directorates · EU [Fiscalis](https://taxation-customs.ec.europa.eu/fiscalis-programme_en) working group
+Led the national AI usage doctrine, covering 93,000 staff · sovereign GenAI pilot with 3,000 users · GenAI across 11 directorates · EU [Fiscalis](https://taxation-customs.ec.europa.eu/fiscalis-programme_en) working group
 
 **[Albert](https://github.com/etalab-ia/franceservices-frontend)** — Generative AI Engineer @ [DINUM](https://github.com/DISIC) ([Etalab](https://github.com/etalab-ia/))
-The French civil service's LLM assistant · [Learn more](https://www.info.gouv.fr/actualite/ia-connaissez-vous-albert)
+The French civil service's LLM assistant, through to its pilot with 3,000 users · [Learn more](https://www.info.gouv.fr/actualite/ia-connaissez-vous-albert)
 
 **[TwinCity](https://github.com/twin-city/unreal-project)** — Lead 3D developer @ French Ministry of the Interior · Government Innovation Fellow ([EIG](https://eig.etalab.gouv.fr/))
 Synthetic data generator to detect bias in pedestrian detection algorithms ·
